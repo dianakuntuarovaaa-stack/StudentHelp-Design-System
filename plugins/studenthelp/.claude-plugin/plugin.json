@@ -1,1 +1,9 @@
-
+{
+  "name": "studenthelp",
+  "description": "StudentHelp дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, токендер",
+  "version": "1.0.0",
+  "author": {
+    "name": "dianakuntuarovaaa-stack"
+  },
+  "keywords": ["figma", "design-system", "studenthelp"]
+}
