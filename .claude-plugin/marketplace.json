@@ -1,1 +1,14 @@
-
+{
+  "name": "studenthelp-design-system",
+  "description": "Диана Кунтуарованың Figma-дағы дизайнға арналған плагиндері",
+  "owner": {
+    "name": "dianakuntuarovaaa-stack"
+  },
+  "plugins": [
+    {
+      "name": "studenthelp",
+      "source": "./plugins/studenthelp",
+      "description": "StudentHelp дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, токендер"
+    }
+  ]
+}
